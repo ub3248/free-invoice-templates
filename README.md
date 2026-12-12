@@ -34,6 +34,20 @@ More detail in these free guides:
 - [Invoice vs receipt: the difference](https://tichkuly.com/guides/invoice-vs-receipt)
 - [How to number invoices](https://tichkuly.com/guides/invoice-numbering)
 
+## Invoicing in the UAE
+
+Guides for businesses in the United Arab Emirates, in plain English (each also has an Arabic version):
+- [UAE VAT invoice rules: what every tax invoice must show](https://tichkuly.com/guides/tax-invoice-uae)
+- [TRN on invoices: when yours and your customer's must appear](https://tichkuly.com/guides/trn-on-invoice-uae)
+- [Tax invoice vs simplified tax invoice](https://tichkuly.com/guides/tax-invoice-vs-simplified-tax-invoice-uae)
+- [Tax credit notes: when and how to issue them](https://tichkuly.com/guides/tax-credit-note-uae)
+- [Arabic and English invoices: what the rules say](https://tichkuly.com/guides/arabic-english-invoice-uae)
+- [How long to keep invoices and VAT records](https://tichkuly.com/guides/invoice-record-keeping-uae)
+- [E-invoicing in the UAE in 2027: dates, scope and how to prepare](https://tichkuly.com/guides/uae-e-invoicing)
+- [Quotation tips for UAE businesses](https://tichkuly.com/guides/quotation-tips-uae)
+- [Chasing late payments: a practical playbook](https://tichkuly.com/guides/chase-late-payments-uae)
+- [Job scheduling for maintenance and cleaning companies](https://tichkuly.com/guides/job-scheduling-maintenance-company)
+
 ## Prefer not to use Word or Excel?
 
 - [Free online invoice generator](https://tichkuly.com/free-invoice-generator): fill in the form and download a PDF. Nothing is uploaded.
@@ -42,7 +56,7 @@ More detail in these free guides:
 - [VAT calculator](https://tichkuly.com/vat-calculator)
 
 These templates are made by [Tichkuly CRM](https://tichkuly.com), a free invoice and quotation app
-for small businesses (Android, phone and computer) that numbers invoices for you and sends them by WhatsApp.
+for businesses of every size (Android, phone and computer) that numbers invoices for you and sends them by WhatsApp.
 
 ## Licence
 
